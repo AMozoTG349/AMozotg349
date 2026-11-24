@@ -25,8 +25,8 @@ Estoy trabajando en  un mentor deportivo con IA, API-first, que ayuda a deportis
 
 ## ⭐ Recomendación de la semana
 <!-- RECOMENDACION:START -->
-**One Piece** · Manga/Anime
-Lo amo, de mis animes favoritos. · [Ver]()
+**Re:Zero** · Anime
+Un joven llega a otro mundo y cada vez que muere vuelve a un punto anterior en el tiempo. · [Ver]()
 <!-- RECOMENDACION:END -->
 
 ## 📫 Contacto
