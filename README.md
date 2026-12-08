@@ -25,8 +25,8 @@ Estoy trabajando en  un mentor deportivo con IA, API-first, que ayuda a deportis
 
 ## ⭐ Recomendación de la semana
 <!-- RECOMENDACION:START -->
-**Overlord** · Anime
-Un jugador queda atrapado en su videojuego con el poder de su personaje intacto. · [Ver]()
+**Dr. Stone** · Anime
+La humanidad queda petrificada y reconstruirla depende de la ciencia. · [Ver]()
 <!-- RECOMENDACION:END -->
 
 ## 📫 Contacto
