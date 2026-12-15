@@ -25,8 +25,8 @@ Estoy trabajando en  un mentor deportivo con IA, API-first, que ayuda a deportis
 
 ## ⭐ Recomendación de la semana
 <!-- RECOMENDACION:START -->
-**Dr. Stone** · Anime
-La humanidad queda petrificada y reconstruirla depende de la ciencia. · [Ver]()
+**Kaguya-sama: Love is War** · Anime
+Dos estudiantes brillantes compiten por lograr que el otro se declare primero. · [Ver]()
 <!-- RECOMENDACION:END -->
 
 ## 📫 Contacto
